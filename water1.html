@@ -1,0 +1,34 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Water Intake Reminder</title>
+    <link rel="stylesheet" href="water1.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💧 Water Intake Reminder</h1>
+
+    <p>Daily Goal (ml)</p>
+    <input type="number" id="goal" placeholder="Enter goal (e.g. 2000)">
+
+    <button onclick="setGoal()">Set Goal</button>
+
+    <h2>Consumed: <span id="consumed">0</span> ml</h2>
+
+    <div class="buttons">
+        <button onclick="addWater(250)">+250 ml</button>
+        <button onclick="addWater(500)">+500 ml</button>
+    </div>
+
+    <div class="progress">
+        <div id="progress-bar"></div>
+    </div>
+
+    <p id="message"></p>
+</div>
+
+<script src="water1.js"></script>
+</body>
+</html>
